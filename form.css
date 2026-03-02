@@ -1,0 +1,188 @@
+/* ===== TAB CONTENT ===== */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* ===== LABEL ===== */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* ===== INPUT ===== */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    background: #EAEFEF;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    color: #000000;
+    outline: none;
+}
+
+input::placeholder {
+    color: #000000;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #000000;
+    color: #EAE4D5;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+button:hover {
+    opacity: .9;
+}
+
+/* ===== CUSTOM SELECT ===== */
+.custom-select {
+    position: relative;
+    margin-bottom: 14px;
+}
+
+/* box utama */
+.select-box {
+    padding: 12px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    background: #EAEFEF;
+    color: #000000;
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+/* arrow */
+.select-box::after {
+    content: "▾";
+    font-size: 15px;
+    opacity: 0.6;
+}
+
+/* dropdown list */
+
+.select-options {
+    display: none;
+}
+
+.custom-select.active .select-options {
+    display: block;
+}
+
+/* OPTION DENGAN LOGO */
+.option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #000000;
+    transition: background .2s ease;
+}
+
+.option img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.option span {
+    font-size: 15px;
+}
+
+/* hover */
+.option:hover {
+    background: #EAEFEF;
+}
+
+/* select-box juga support logo */
+.select-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ===== FIX UKURAN LOGO SETELAH DIPILIH ===== */
+
+/* logo di dropdown option */
+.option img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* logo di select-box (SETELAH DIPILIH) */
+.select-box img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* ===============================
+   OPTION DROPDOWN – CLEAN THEME
+================================ */
+
+.select-options {
+    background: #EAEFEF; /* sama kaya input */
+    border: 1px solid #334155;
+    border-radius: 15px;
+}
+
+/* option item */
+.select-options .option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    background: #EAEFEF;/* sama kaya input */
+    border-bottom: 1px solid #334155; /* garis pemisah */
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+/* hapus garis terakhir */
+.select-options .option:last-child {
+    border-bottom: none;
+}
+
+/* hover */
+.select-options .option:hover {
+    background: #B6B09F; /* tetap senada */
+    filter: brightness(1.2);
+}
+
+/* logo */
+.select-options .option img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* text */
+.select-options .option span {
+    color: #000000;
+    font-size: 12px;
+    font-weight: 500;
+}
+

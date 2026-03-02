@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>SMM Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#EAEFEF">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tabs.css">
+<link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+
+    <div class="title">
+        <h1>LANNEFY —</h1>
+        <p>Selamat datang di <span class="bt">LANNEFY !</span> 👋🏻 —  platform SMM Panel yang menyediakan berbagai layanan peningkatan interaksi sosial media secara cepat, aman, dan terpercaya. <br>
+Menyediakan layanan followers dengan berbagai opsi pilihan kualitas serta dengan harga termurah.
+           </p>
+        <br>
+        <p>Note :  Buat Pesanan diatas <span class="bt">Rp. 12.000</span> & baca <span class="bt">Tab Aturan Order</span> sebelum membuat pesanan !</p>
+    </div>
+    
+      <div class="banner">
+    <img src="banner.jpeg" alt="Banner">
+</div>
+     
+    
+<div class="container">
+
+
+    <!-- TAB -->
+    <div class="tabs">
+        <button class="tab-btn active">Buat Pesanan</button>
+        <button class="tab-btn">Aturan Order !</button>
+        <div class="tab-indicator"></div>
+    </div>
+
+    <!-- ===== TAB CUSTOM ===== -->
+    <div class="tab-content active" id="custom">
+
+        <label>Kategori Aplikasi</label>
+        <div class="custom-select" id="appSelect">
+            <div class="select-box">Pilih Aplikasi</div>
+            <div class="select-options">
+
+                <div class="option" data-value="instagram">
+                    <img src="instagram.png">
+                    <span>Instagram</span>
+                </div>
+
+                <div class="option" data-value="tiktok">
+                    <img src="tiktok.png">
+                    <span>TikTok</span>
+                </div>
+            </div>
+        </div>
+        <input type="hidden" id="app">
+
+        <label>Kategori Layanan</label>
+        <div class="custom-select" id="categorySelect">
+            <div class="select-box">Pilih Kategori</div>
+            <div class="select-options"></div>
+        </div>
+        <input type="hidden" id="category">
+
+        <label>Layanan</label>
+        <div class="custom-select" id="serviceSelect">
+            <div class="select-box">Pilih Layanan</div>
+            <div class="select-options"></div>
+        </div>
+        <input type="hidden" id="service">
+
+        <label>Username / Link Profil</label>
+        <input type="text" id="username" placeholder="masukan username/link Profil">
+
+        <label>Kuantitas</label>
+        <input type="number" id="quantity" placeholder="berapa banyak?">
+
+        <label>Total Harga</label>
+        <input type="text" id="price" readonly placeholder="Rp.">
+      
+
+        <button id="orderBtn">Buat Pesanan</button>
+    </div>
+    
+    <!-- rules -->
+    <div class="tab-content">
+        <p style="text-align: center; color: #000000; font-size: 15px; font-weight: bold;"> #1 Aturan sebelum melakukan pemesanan</p>
+        <hr>
+        <div class="stylepr">
+            <p>[1] Pastikan akun sosial media bersifat Publik, jangan Private.</p>
+            <p>[2] Sebelum membuat pesanan layanan instagram, Nonaktifkan fitur "Laporan untuk di tinjau" pada : pengaturan → ikuti & undang teman</p>
+            <p>[3] Jangan Ubah Profil (Nama, Foto Profil dan lain lain) jika pesanan masih dalam proses.</p>
+            <p>[4] Minimal pesanan = Rp. 12.000</p>
+            <br>
+            
+                               <p style="text-align: center; color: #000000; font-size: 15px; font-weight: bold;"> #2 Informasi Layanan</p>
+            <hr>
+            <p>- Low Quality/Kualitas Rendah = Layanan dengan harga termurah namun seringkali terdapat masalah pada berbagai aspek layanan, seperti : Followers tidak permanen (hanya 20-30%), Followers turun secara drastis. </p>
+            <p>- Medium Quality/Good Quality = Layanan dengan kualitas menengah, estimasi foll masuk (cepet), tidak semua permanen (60-81%),</p>
+            <p>- High Quality/Kualitas Tinggi = Layanan dengan kualitas tinggi, followers stabil, penurunan lebih sedikit (rating followers awet = 70-80%)</p>
+            <p>- Premium Quality/Kualitas premium = Layanan dengan kualitas terbaik, followers premium harga premium, rating followers yang permanen 87-95% </p>
+            <p>- Real Quality/Kualitas Asli = Layanan dengan 60-80% Followers nya akun real</p>
+            <p>- Old Quality/OldAcc/Kualitas Lama = Followers Memiliki Akun yang sudah dibuat dari lama (tidak ada tulisan akun baru disetiap akun followers)</p>
+            <p>- RECOMMENDED = Label Rekomendasi terdapat pada layanan yang direkomendasikan</p>
+            <p>- Layanan Bergaransi = Layanan dengan label garansi bisa refill/isi ulang gratis jika mengalami penurunan</p>
+            <br>       
+            
+                   <p style="text-align: center; color: #000000; font-size: 15px; font-weight: bold;"> #3 Syarat & Ketentuan</p>
+            <hr>
+            <p>[1] Pastikan mengisi form username/link dengan benar, karena kami tidak bisa membatalkan pesanan !</p>
+            <p>[2] Jangan menggunakan lebih dari satu layanan sekaligus untuk username/link yang sama. Harap tunggu sampai status pesanan selesai.</p>
+            <p>[3] Setelah order dimasukan, jika username/link yang diinput tidak ditemukan (diganti/diprivate/dihapus), orderan akan otomatis menjadi completed dan tidak ada refund.</p>
+            <p>[4] Website ini serba otomatis, jadi hati-hati dan perhatikan link sebelum order dan tidak ada Refund.</p>
+            <p>[5] Jika dikonfirmasi layanan error, maka pembeli bisa memilih layanan lain yang tersedia.</p>
+            <p>[6] Layanan dengan harga rendah dapat mengalami berbagai masalah seperti pada drop rate maupun pada estimasi pesanan. (bisa juga layanan error)</p>
+            <p>[7] Gunakan layanan Recomended agar hasil maksimal.</p>
+            <p>[8] pesanan akan dikonfirmasikan selesai paling lambat 4-6 hari dan cepat 1-3 hari. jika dalam 7-10 hari pesanan belum ada yang masuk bisa hubungi admin kembali apakah layanan itu error atau tidak, jika layanan yang digunakan error maka pembeli bisa melakukan pemesanan ulang di layanan yang lainnya.</p>
+            <p>[9] pesanan lama masuk karena ada beberapa faktor (1) Server sedang sibuk, (2) Antrian Panjang, (3) Layanan error.</p>
+            <p>[10] Complain layanan error akan dikonfirmasi setelah 7-10 hari semenjak tanggal pembuatan pesanan oleh admin.</p>
+            <hr>
+            <p>Membuat pesanan sama dengan setuju dengan kebijakan & ketentuan kami. <br><br> Terimakasih.</p>
+        </div>
+    </div>
+
+</div>
+    
+   <div class="confirm-sheet" id="confirmSheet">
+  <div class="confirm-box">
+    <div class="confirm-header">
+      <img src="konfirmasi.png">
+      <span>Konfirmasi Pesanan</span>
+    </div>
+
+    <div class="confirm-body" id="confirmDetail"></div>
+
+    <div class="confirm-action">
+      <button id="cancelConfirm">Batal</button>
+      <button id="sendWa">Buat Pesanan</button>
+    </div>
+  </div>
+</div>
+    
+    
+
+<script src="script.js"></script>
+</body>
+</html>

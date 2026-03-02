@@ -1,0 +1,131 @@
+.tabs {
+    display: flex;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    color: #000000;
+    padding: 12px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    color: #000000;
+}
+
+.tab-indicator {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 3px;
+    background: #000000;
+    transition: 0.3s;
+}
+
+/* BACKGROUND SHEET */
+.confirm-sheet {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.25s ease;
+  z-index: 9999;
+}
+
+.confirm-sheet.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* BOX */
+.confirm-box {
+  background: #EAEFEF;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px 20px 0 0;
+  padding: 18px;
+  animation: slideUp .25s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+/* HEADER */
+.confirm-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.confirm-header img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+/* BODY */
+.confirm-body {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+/* BUTTON AREA */
+.confirm-action {
+  display: flex;
+  gap: 10px;
+}
+
+.confirm-action button {
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* BATAL */
+#cancelConfirm {
+  background: #f1f1f1;
+  color: #333;
+    border: 1px solid #000000;
+}
+
+/* BUAT PESANAN */
+#sendWa {
+  background: linear-gradient(135deg, #25D366, #1ebe5d);
+  color: white;
+    border: 1px solid #000000;
+}
+
+.confirm-box {
+  background: #EAEFEF;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px 20px 0 0;
+  padding: 18px;
+  animation: slideUp .25s ease;
+  color: #000000; /* ⬅ semua teks di dalam box jadi hitam */
+}
+
+.confirm-header span {
+  color: #000000;
+}
+
